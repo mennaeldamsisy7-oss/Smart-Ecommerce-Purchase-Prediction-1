@@ -1,0 +1,6 @@
+Algorithm,Accuracy,Precision,Recall,F1-Score
+Naive Bayes,0.7108,0.3288,0.8141,0.4684
+KNN,0.8796,0.6803,0.4346,0.5304
+Logistic Regression,0.8894,0.7718,0.4162,0.5408
+Decision Tree,0.8632,0.5609,0.5785,0.5696
+Random Forest,0.9041,0.7534,0.5759,0.6528
